@@ -1,0 +1,9 @@
+model,task,metric,mean,std
+GA-NN,classification,Accuracy,0.964,0.012
+GA-NN,classification,Precision,0.9829,0.006
+GA-NN,classification,Recall,0.9597,0.0166
+GA-NN,classification,F1,0.9711,0.0097
+GA-NN,regression,MAE,42.175,0.9216
+GA-NN,regression,MSE,2818.305,130.4039
+GA-NN,regression,RMSE,53.0751,1.2178
+GA-NN,regression,R2,0.4681,0.0246
